@@ -18,7 +18,16 @@ The goal of this project is to:
 
 
 Dataset
+Dataset Loading
 
+To simplify data access, this project uses the `kagglehub` library to download the dataset programmatically.
+
+This allows users to directly fetch the dataset without manually downloading it.
+
+Install kagglehub
+
+bash
+pip install kagglehub
 The dataset used in this project is the Amazon Product Reviews Dataset.
 
 It contains:
@@ -96,7 +105,7 @@ Tech Stack
  1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/product-recommendation-system.git
+git clone https://github.com/Ashborn-33/product-recommendation-system.git
 cd product-recommendation-system
 ```
 
